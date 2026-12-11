@@ -1,0 +1,296 @@
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\appsettings.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.staticwebassets.runtime.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.staticwebassets.endpoints.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.exe
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.deps.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.runtimeconfig.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.dll
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.pdb
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.AssemblyInfoInputs.cache
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.AssemblyInfo.cs
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.csproj.CoreCompileInputs.cache
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.RazorAssemblyInfo.cache
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.RazorAssemblyInfo.cs
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\scopedcss\bundle\Website Project.styles.css
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\scopedcss\projectbundle\Website Project.bundle.scp.css
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\bw5q5mx67k-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\5kj9gu5wez-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\sjgsipa8yh-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\fam5pxxi68-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\lvrx4lzyoi-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\zmtqs35f8d-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\o9zghwanta-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\n2c1uvofnn-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\z3zhe4je34-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\icvksj06cm-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\3tqdmsiosn-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\hgnm55qvm5-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\jzqn71r2hd-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\7cgnq6mzu6-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\j4ib9aj6lt-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\rlqg43lr4z-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\rtpsqxtyx2-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\waymf09vzx-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\76sdxupad3-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\l9ton47c2i-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\pgc6zw91c3-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\5qlt6pazg5-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\xfkquiwec5-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\0hlikrdcu5-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\3hu3lytfv6-{0}-06098lyss8-06098lyss8.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\q8dns9p4m9-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\24fm1o8ezz-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\8tp9b3jopb-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\3bls0y6lsr-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\4gmqa4t3za-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\1xyqtgbbbz-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\927ps69aig-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\flnpohbtpe-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\m43x0j5g9s-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\67uq71wphc-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\jmt46gn7fx-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\th32ztxsas-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\swuo47f65x-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\a69inmiwtb-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\0y6e2xrwnz-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\a4d74o8gka-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\qrtxkdamv0-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\pk0ccenudj-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\sdr2h3fynf-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\d61gm1wnrl-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\k35hdkoyr7-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\wyvyr77etw-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\9qx8jjq2sc-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\jbyjoixhju-{0}-356vix0kms-356vix0kms.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\4ft1irxapu-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\5s2qlwd2v9-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\75eqdyvly6-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\ic1avsvhit-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\mldmhrctpr-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\zcbt0wo7dl-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\369l0n26gd-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\3601o6c51b-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\q2hpxz3hb0-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\yu1gdlnwzy-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\6zx3ltps4w-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\f0tqslp7mf-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\x3ipgqr2tm-{0}-pc6qy82yo5-pc6qy82yo5.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\4tqrsb4zbi-{0}-pc6qy82yo5-pc6qy82yo5.gz
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.dll
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\refint\Website Project.dll
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.pdb
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.genruntimeconfig.cache
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\ref\Website Project.dll
+C:\Users\emeris\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\qd2gyhf4dh-{0}-hsllvji7gm-hsllvji7gm.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\appsettings.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.staticwebassets.runtime.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.staticwebassets.endpoints.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.exe
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.deps.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.runtimeconfig.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.dll
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\bin\Debug\net10.0\Website Project.pdb
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.AssemblyInfoInputs.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.AssemblyInfo.cs
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.csproj.CoreCompileInputs.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.RazorAssemblyInfo.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.RazorAssemblyInfo.cs
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\scopedcss\bundle\Website Project.styles.css
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\scopedcss\projectbundle\Website Project.bundle.scp.css
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\qd2gyhf4dh-{0}-1eocyrseq1-1eocyrseq1.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\bw5q5mx67k-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\5kj9gu5wez-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\sjgsipa8yh-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\fam5pxxi68-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\lvrx4lzyoi-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\zmtqs35f8d-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\o9zghwanta-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\n2c1uvofnn-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\z3zhe4je34-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\icvksj06cm-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\3tqdmsiosn-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\hgnm55qvm5-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\jzqn71r2hd-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\7cgnq6mzu6-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\j4ib9aj6lt-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\rlqg43lr4z-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\rtpsqxtyx2-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\waymf09vzx-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\76sdxupad3-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\l9ton47c2i-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\pgc6zw91c3-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\5qlt6pazg5-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\xfkquiwec5-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\0hlikrdcu5-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\3hu3lytfv6-{0}-06098lyss8-06098lyss8.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\q8dns9p4m9-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\24fm1o8ezz-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\8tp9b3jopb-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\3bls0y6lsr-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\4gmqa4t3za-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\1xyqtgbbbz-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\927ps69aig-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\flnpohbtpe-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\m43x0j5g9s-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\67uq71wphc-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\jmt46gn7fx-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\th32ztxsas-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\swuo47f65x-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\a69inmiwtb-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\0y6e2xrwnz-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\a4d74o8gka-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\qrtxkdamv0-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\pk0ccenudj-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\sdr2h3fynf-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\d61gm1wnrl-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\k35hdkoyr7-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\wyvyr77etw-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\9qx8jjq2sc-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\jbyjoixhju-{0}-356vix0kms-356vix0kms.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\4ft1irxapu-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\5s2qlwd2v9-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\75eqdyvly6-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\ic1avsvhit-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\mldmhrctpr-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\zcbt0wo7dl-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\369l0n26gd-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\3601o6c51b-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\q2hpxz3hb0-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\yu1gdlnwzy-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\6zx3ltps4w-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\f0tqslp7mf-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\x3ipgqr2tm-{0}-pc6qy82yo5-pc6qy82yo5.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\compressed\4tqrsb4zbi-{0}-pc6qy82yo5-pc6qy82yo5.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.dll
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\refint\Website Project.dll
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.pdb
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website Project.genruntimeconfig.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\ref\Website Project.dll
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\Web Projects\Website Project\Website Project\obj\Debug\net10.0\Website .EFFDEB5F.Up2Date
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\bin\Debug\net10.0\appsettings.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\bin\Debug\net10.0\Website Project.staticwebassets.endpoints.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\bin\Debug\net10.0\Website Project.staticwebassets.runtime.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\bin\Debug\net10.0\Website Project.exe
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\bin\Debug\net10.0\Website Project.deps.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\bin\Debug\net10.0\Website Project.runtimeconfig.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\bin\Debug\net10.0\Website Project.dll
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\bin\Debug\net10.0\Website Project.pdb
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.AssemblyInfoInputs.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.AssemblyInfo.cs
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.csproj.CoreCompileInputs.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.RazorAssemblyInfo.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.RazorAssemblyInfo.cs
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\scopedcss\bundle\Website Project.styles.css
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\scopedcss\projectbundle\Website Project.bundle.scp.css
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\qd2gyhf4dh-{0}-1eocyrseq1-1eocyrseq1.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\bw5q5mx67k-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\5kj9gu5wez-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\sjgsipa8yh-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\fam5pxxi68-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\lvrx4lzyoi-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\zmtqs35f8d-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\o9zghwanta-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\n2c1uvofnn-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\z3zhe4je34-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\icvksj06cm-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\3tqdmsiosn-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\hgnm55qvm5-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\jzqn71r2hd-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\7cgnq6mzu6-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\j4ib9aj6lt-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\rlqg43lr4z-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\rtpsqxtyx2-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\waymf09vzx-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\76sdxupad3-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\l9ton47c2i-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\pgc6zw91c3-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\5qlt6pazg5-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\xfkquiwec5-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\0hlikrdcu5-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\3hu3lytfv6-{0}-06098lyss8-06098lyss8.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\q8dns9p4m9-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\24fm1o8ezz-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\8tp9b3jopb-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\3bls0y6lsr-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\4gmqa4t3za-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\1xyqtgbbbz-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\927ps69aig-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\flnpohbtpe-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\m43x0j5g9s-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\67uq71wphc-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\jmt46gn7fx-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\th32ztxsas-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\swuo47f65x-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\a69inmiwtb-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\0y6e2xrwnz-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\a4d74o8gka-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\qrtxkdamv0-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\pk0ccenudj-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\sdr2h3fynf-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\d61gm1wnrl-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\k35hdkoyr7-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\wyvyr77etw-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\9qx8jjq2sc-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\jbyjoixhju-{0}-356vix0kms-356vix0kms.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\4ft1irxapu-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\5s2qlwd2v9-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\75eqdyvly6-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\ic1avsvhit-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\mldmhrctpr-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\zcbt0wo7dl-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\369l0n26gd-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\3601o6c51b-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\q2hpxz3hb0-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\yu1gdlnwzy-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\6zx3ltps4w-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\f0tqslp7mf-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\x3ipgqr2tm-{0}-pc6qy82yo5-pc6qy82yo5.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\compressed\4tqrsb4zbi-{0}-pc6qy82yo5-pc6qy82yo5.gz
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.dll
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\refint\Website Project.dll
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.pdb
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website Project.genruntimeconfig.cache
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\ref\Website Project.dll
+C:\Users\tlhoa\OneDrive - ADvTECH Ltd\Documents\My Projects\Traveling Agency Company\Website Project\obj\Debug\net10.0\Website .EFFDEB5F.Up2Date

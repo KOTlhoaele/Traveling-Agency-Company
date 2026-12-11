@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<div class="container py-4" style="max-width: 600px;">
+    <h2 class="mb-4 text-center">Contact Us</h2>
+
+    <form method="post">
+        <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="Kindly enter your first and last name" required />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" placeholder=" Please enter your email in this format 'name@example.com'." required />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" placeholder="Please enter your 10 digit phone number." />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-control" placeholder="Please state the subject of your query." />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" placeholder="Please state in detail what your query is about."></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Promotions</label>
+            <textarea class="form-control" rows="4" placeholder="You are welcome to provide your email to recieve any specials we have every month."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Submit</button>
+    </form>
+</div>
